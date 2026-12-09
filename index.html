@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yeshwanth Reddy — GenAI Engineer</title>
+  <meta name="description" content="Jakka Yeshwanth Reddy — GenAI Engineer specializing in Agentic AI and RAG systems. Building production-grade LLM applications with LangChain, LangGraph, FastAPI and Gemini." />
+  <meta name="theme-color" content="#05060f" />
+  <meta property="og:title" content="Yeshwanth Reddy — GenAI Engineer" />
+  <meta property="og:description" content="Agentic AI & RAG systems engineer. LangChain · LangGraph · FastAPI · Gemini." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230a0c1c'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='bold' fill='url(%23g)' text-anchor='middle'%3EY%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 3D particle background -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo" aria-label="Home">YR<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-cta">Let's Talk</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section id="home" class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="availability reveal">
+          <span class="dot"></span> Open to GenAI / Agentic AI roles
+        </div>
+        <p class="eyebrow reveal">Hi, I'm</p>
+        <h1 class="hero-name reveal">Yeshwanth<br /><span class="grad">Reddy</span></h1>
+        <p class="hero-role reveal">GenAI Engineer · Agentic AI &amp; RAG Systems</p>
+        <p class="hero-desc reveal">
+          I design and ship production-grade AI systems — from RAG pipelines and
+          multi-step agentic workflows to LLM-powered backends that solve real problems.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">View Projects <span aria-hidden="true">→</span></a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <div class="stat-num"><span data-target="2">0</span>+</div>
+            <p>Internships</p>
+          </div>
+          <div class="stat">
+            <div class="stat-num"><span data-target="8">0</span>+</div>
+            <p>AI Systems Built</p>
+          </div>
+          <div class="stat">
+            <div class="stat-num"><span data-target="1">0</span></div>
+            <p>Live Client</p>
+          </div>
+          <div class="stat">
+            <div class="stat-num"><span data-target="15">0</span>+</div>
+            <p>Technologies</p>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to about">
+        <span class="mouse"></span>
+      </a>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">About</span>
+        <h2>Building AI that actually ships.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a GenAI Engineer specializing in <strong>Agentic AI</strong> and
+            <strong>RAG systems</strong>, with hands-on production experience across
+            LangChain, LangGraph and LLM-integrated backends built with FastAPI and Gemini.
+          </p>
+          <p>
+            I've shipped live features for a Canada-based client and independently built
+            end-to-end GenAI systems — including a natural-language-to-SQL engine and a
+            document-parsing pipeline. I like owning problems from architecture to
+            deployment, not just prompting.
+          </p>
+          <div class="chips">
+            <span>LangChain</span>
+            <span>LangGraph</span>
+            <span>RAG</span>
+            <span>FastAPI</span>
+            <span>Gemini</span>
+            <span>Agentic AI</span>
+          </div>
+        </div>
+        <aside class="about-card tilt reveal" data-tilt>
+          <div class="about-card-row">
+            <span class="about-label">Location</span>
+            <span>Hyderabad, India</span>
+          </div>
+          <div class="about-card-row">
+            <span class="about-label">Focus</span>
+            <span>Agentic AI · RAG</span>
+          </div>
+          <div class="about-card-row">
+            <span class="about-label">Education</span>
+            <span>B.Tech CSE, 2025</span>
+          </div>
+          <div class="about-card-row">
+            <span class="about-label">Status</span>
+            <span class="status-live"><i></i> Available</span>
+          </div>
+          <a href="mailto:yashwanthreddyjakka05@gmail.com" class="about-mail">yashwanthreddyjakka05@gmail.com</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Experience</span>
+        <h2>Where I've built.</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-card tilt" data-tilt>
+            <div class="t-head">
+              <div>
+                <h3>GenAI Developer Intern</h3>
+                <p class="company">QuantumIT Innovation</p>
+              </div>
+              <span class="date">May 2026 — Present</span>
+            </div>
+            <p class="loc">Hyderabad, India · Remote</p>
+            <ul class="bullets">
+              <li>Built a <strong>RAG-based cost estimates service</strong> combining rule-based pricing with Gemini reasoning for cost ranges, material/labor breakdowns and timelines.</li>
+              <li>Built the <strong>PhotoTag AI Agent</strong> using Gemini Vision to detect and classify site conditions from photos, generating structured metadata.</li>
+              <li>Built an <strong>SEO content rewrite pipeline</strong> — prompt-engineered Gemini workflows generating meta titles, descriptions and FAQs per page with quality validation.</li>
+              <li>Built <strong>web scraping pipelines</strong> (Playwright, BeautifulSoup) extracting supplier product/pricing data into structured datasets.</li>
+              <li>Contributing to the <strong>Meinhaus Chatbot</strong>, a customer-facing conversational agent using LangChain and RAG.</li>
+              <li>Built a <strong>professional support chatbot</strong> with agentic RAG + tool-calling for querying job status, payments, history and missing documents.</li>
+            </ul>
+            <div class="chips">
+              <span>LangChain</span><span>Gemini</span><span>FastAPI</span><span>Playwright</span><span>RAG</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-card tilt" data-tilt>
+            <div class="t-head">
+              <div>
+                <h3>GenAI &amp; Agentic AI Research Intern</h3>
+                <p class="company">Innomatics Research Labs</p>
+              </div>
+              <span class="date">Nov 2025 — Feb 2026</span>
+            </div>
+            <p class="loc">Hyderabad, India</p>
+            <ul class="bullets">
+              <li>Built <strong>AI agent workflows with LangGraph</strong> using cyclic graphs for multi-step reasoning and basic self-correction.</li>
+              <li>Implemented <strong>RAG systems</strong> with LangChain and ChromaDB to ground LLM answers in retrieved context.</li>
+              <li>Built <strong>n8n automation pipelines</strong> integrating LLMs with Gmail and databases to automate repetitive tasks.</li>
+            </ul>
+            <div class="chips">
+              <span>LangGraph</span><span>ChromaDB</span><span>n8n</span><span>RAG</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Skills</span>
+        <h2>My technical toolkit.</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card tilt reveal" data-tilt>
+          <div class="skill-icon">🧠</div>
+          <h3>Generative AI &amp; Agentic Systems</h3>
+          <div class="chips">
+            <span>LLMs (Gemini, OpenAI, Claude)</span><span>AI Agents</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Prompt Engineering</span><span>Claude Code</span>
+          </div>
+        </div>
+        <div class="skill-card tilt reveal" data-tilt>
+          <div class="skill-icon">🗂️</div>
+          <h3>Vector Databases &amp; Retrieval</h3>
+          <div class="chips">
+            <span>ChromaDB</span><span>Pinecone</span><span>Qdrant</span><span>FAISS</span>
+          </div>
+        </div>
+        <div class="skill-card tilt reveal" data-tilt>
+          <div class="skill-icon">💻</div>
+          <h3>Programming &amp; Data</h3>
+          <div class="chips">
+            <span>Python</span><span>NumPy</span><span>Pandas</span><span>SQL (MySQL)</span><span>Git</span><span>GitHub</span>
+          </div>
+        </div>
+        <div class="skill-card tilt reveal" data-tilt>
+          <div class="skill-icon">⚙️</div>
+          <h3>Backend &amp; Deployment</h3>
+          <div class="chips">
+            <span>FastAPI</span><span>Streamlit</span><span>n8n</span>
+          </div>
+        </div>
+        <div class="skill-card tilt reveal" data-tilt>
+          <div class="skill-icon">👁️</div>
+          <h3>ML &amp; Computer Vision</h3>
+          <div class="chips">
+            <span>Scikit-learn</span><span>Classification</span><span>Regression</span><span>Clustering</span><span>Ensemble Methods</span><span>OpenCV</span><span>Gemini Vision</span><span>NLP</span>
+          </div>
+        </div>
+        <div class="skill-card tilt reveal" data-tilt>
+          <div class="skill-icon">🔬</div>
+          <h3>Deep Learning</h3>
+          <div class="chips">
+            <span>PyTorch</span><span>Neural Networks</span>
+          </div>
+        </div>
+        <div class="skill-card tilt reveal" data-tilt>
+          <div class="skill-icon">☁️</div>
+          <h3>Cloud</h3>
+          <div class="chips">
+            <span>AWS (Lambda, QuickSight)</span><span>Azure</span><span>GCP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Projects</span>
+        <h2>Things I've shipped.</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card tilt reveal" data-tilt>
+          <div class="project-top">
+            <span class="project-num">01</span>
+            <span class="project-badge">GenAI</span>
+          </div>
+          <h3>Resume-to-CSV Extraction System</h3>
+          <p class="project-desc">
+            A bulk resume-parsing web app that extracts structured data from ZIP archives
+            of mixed PDF/DOCX resumes.
+          </p>
+          <ul class="bullets">
+            <li>Integrated Google Gemini via LangChain with schema-based structured output to extract name, email, phone, skills, experience and links.</li>
+            <li>Built a document pipeline with PyMuPDF and python-docx, turning text into clean Pandas DataFrames with CSV export.</li>
+          </ul>
+          <div class="chips">
+            <span>Streamlit</span><span>LangChain</span><span>Gemini</span><span>PyMuPDF</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Yashreddy05/resume-to-csv-extractor" target="_blank" rel="noopener" aria-label="Resume-to-CSV project repository">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card tilt reveal" data-tilt>
+          <div class="project-top">
+            <span class="project-num">02</span>
+            <span class="project-badge">NL2SQL</span>
+          </div>
+          <h3>Clinic NL2SQL — Natural Language to SQL</h3>
+          <p class="project-desc">
+            A system that lets users query a clinic database in plain English, powered by
+            Vanna AI 2.0 and Gemini.
+          </p>
+          <ul class="bullets">
+            <li>Designed a FastAPI <code>/chat</code> endpoint returning SQL results, structured data and auto-generated Plotly visualizations.</li>
+            <li>Implemented a SQL safety layer restricting execution to SELECT-only, blocking destructive keywords and system-table access.</li>
+            <li>Seeded agent memory with 15 example Q→SQL pairs and validated against 20 test questions.</li>
+          </ul>
+          <div class="chips">
+            <span>Vanna AI 2.0</span><span>FastAPI</span><span>Gemini</span><span>SQLite</span><span>Plotly</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Yashreddy05/NL2SQL" target="_blank" rel="noopener" aria-label="Clinic NL2SQL project repository">GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Education & Certifications ===== -->
+    <section id="education" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Education &amp; Certifications</span>
+        <h2>Foundations.</h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card tilt reveal" data-tilt>
+          <span class="edu-icon">🎓</span>
+          <h3>Bachelor of Technology — Computer Science</h3>
+          <p class="company">Vidya Jyothi Institute of Technology</p>
+          <p class="loc">Hyderabad, India · 2021 — 2025</p>
+        </div>
+        <div class="edu-card tilt reveal" data-tilt>
+          <span class="edu-icon">📜</span>
+          <h3>Data Science with Python</h3>
+          <p class="company">FSP Assessment</p>
+          <p class="loc">Certification</p>
+        </div>
+        <div class="edu-card tilt reveal" data-tilt>
+          <span class="edu-icon">🏅</span>
+          <h3>GenAI with Agentic AI Internship</h3>
+          <p class="company">Innomatics Research Labs</p>
+          <p class="loc">Certification</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section contact">
+      <div class="contact-inner reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Let's build something<br /><span class="grad">intelligent.</span></h2>
+        <p class="contact-sub">
+          Have a GenAI problem worth solving, or a role in mind? I'd love to hear about it.
+        </p>
+        <a href="mailto:yashwanthreddyjakka05@gmail.com" class="btn btn-primary btn-lg">
+          yashwanthreddyjakka05@gmail.com
+        </a>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/yashwanth-reddyy05/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/Yashreddy05/Yashreddy05" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year">2026</span> Jakka Yeshwanth Reddy · Built with curiosity &amp; code.</p>
+    </footer>
+  </main>
+
+  <!-- Three.js — particle neural network -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
